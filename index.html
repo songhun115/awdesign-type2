@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>type2</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/jquery-1.11.3.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body>
+    <main class="main" id="main">
+        <section class="visual-area visual-slide">
+            <div class="box">
+                <div class="swiper visual-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="thumbnail"><img src="img/main/1.jpg" alt=""></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="thumbnail"><img src="img/main/2.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="swiper-button-next"><img src="img/common/slide-arrow-right.png" alt=""></div>
+                    <div class="swiper-button-prev"><img src="img/common/slide-arrow-left.png" alt=""></div>
+                <script>
+                    var swiper = new Swiper(".visual-swiper", {
+                        loop: true,
+                        effect: 'fade',
+                        navigation: {
+                            nextEl: ".swiper-button-next",
+                            prevEl: ".swiper-button-prev",
+                        },
+                    });
+                </script>
+                <div class="txt">
+                    <h3>BEAUTY OF <br> REST FOR YOU</h3>
+                </div>
+            </div>
+        </section>
+        <section class="review-sec">
+            <div class="box">
+                <div class="content">
+                    <div class="txt">
+                        <h3>DELIA <br> PREVIEW</h3>
+                        <h6>[delli:당신의 휴식을 위하여]</h6>
+                        <p>이곳의 공간은 당신의 휴식에 필요한 것들로 준비해두었습니다. <br>
+                            이곳에 것들이 당신의 휴식에 꽃향기처럼 드리울 수 있도록 최선을 다 해 드릴게요.<br>
+                            오랜만에 느끼는 여유로움을 통해 그 동안에 피로는 잠시 잊어두세요.<br>
+                            이곳에서의 시간들은 오직 당신의 휴식을 위해 흘러갑니다.</p>
+                    </div>
+                </div>
+                <div class="thumbnail"><img src="img/main/3.png" alt=""></div>
+            </div>
+        </section>
+
+        <section >
+            <div class="room-preview">
+                <div class="box">
+                     <div class="swiper room-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="thumbnail"><img src="img/main/1.jpg" alt=""></div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="thumbnail"><img src="img/main/2.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
+                    <!-- <div class="swiper-button-next"><img src="img/common/slide-arrow-right.png" alt=""></div>
+                    <div class="swiper-button-prev"><img src="img/common/slide-arrow-left.png" alt=""></div> -->
+                <script>
+                    var swiper = new Swiper(".room-swiper", {
+                        loop: true,
+                        effect: 'fade',
+                        navigation: {
+                            nextEl: ".swiper-button-next",
+                            prevEl: ".swiper-button-prev",
+                        },
+                    });
+                </script>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</body>
+
+</html>
